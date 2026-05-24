@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gợi ý chức năng đăng nhập</title>
+</head>
+<body>
+    <h1>Gợi ý xây dựng chức năng đăng nhập cho người dùng</h1>
+    <h2>Các bước cần thực hiện:</h2>
+    <ol>
+        <li>Thiết kế giao diện trang đăng nhập (Login Form) với các trường: Tên đăng nhập và Mật khẩu.</li>
+        <li>Kiểm tra đầu vào của người dùng (ví dụ: không để trống trường, kiểm tra định dạng hợp lệ).</li>
+        <li>Gửi yêu cầu đăng nhập lên server (có thể dùng HTML Form hoặc AJAX nếu dùng JavaScript).</li>
+        <li>Phía server: 
+            <ul>
+                <li>Nhận dữ liệu đăng nhập (username, password).</li>
+                <li>Kiểm tra thông tin tài khoản trong cơ sở dữ liệu.</li>
+                <li>Nếu đúng, trả về token/thiết lập session để xác nhận người dùng đã đăng nhập.</li>
+                <li>Nếu sai, trả về thông báo lỗi.</li>
+            </ul>
+        </li>
+        <li>Quản lý trạng thái đăng nhập trên client (ví dụ: lưu token, chuyển hướng trang sau khi đăng nhập thành công).</li>
+        <li>Thiết kế chức năng đăng xuất cho người dùng.</li>
+    </ol>
+
+    <h2>Cấu trúc file cần thiết (gợi ý):</h2>
+    <ul>
+        <li><strong>login.html</strong>: Giao diện và form đăng nhập.</li>
+        <li><strong>main.html</strong>: Trang sau khi đăng nhập thành công.</li>
+        <li><strong>styles.css</strong>: Định dạng giao diện.</li>
+        <li><strong>login.js</strong>: Xử lý logic đăng nhập phía client (kiểm tra form, gọi API, xử lý phản hồi).</li>
+        <li><strong>server.js / server.php / server.py</strong>: File backend xử lý xác thực đăng nhập.</li>
+        <li><strong>users.db</strong> (hoặc kết nối tới database): Lưu thông tin tài khoản người dùng.</li>
+    </ul>
+    
+    <h2>Lưu ý:</h2>
+    <ul>
+        <li>Đảm bảo bảo mật khi lưu trữ và truyền tải mật khẩu (nên mã hóa mật khẩu ở backend, sử dụng HTTPS...).</li>
+        <li>Có thể sử dụng framework hoặc thư viện hỗ trợ như ExpressJS (Node.js), Flask (Python), Laravel (PHP)...</li>
+    </ul>
+</body>
+</html>
